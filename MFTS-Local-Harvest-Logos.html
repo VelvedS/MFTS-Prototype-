@@ -270,12 +270,12 @@ document.getElementById('pals').innerHTML=ph;
 var out='';
 Object.keys(N).forEach(function(nk){
   var items=K.filter(function(k){return k[1]===nk;}),nn=items.filter(function(k){return k[8];}).length;
-  out+='<section class="sec" id="name-'+nk+'"><div class="sechead"><h2>'+N[nk].title+'</h2><span class="count">'+items.length+' concepts · '+nn+' new</span></div><div class="grid">';
+  out+='<section class="sec" id="name-'+nk+'"><div class="sechead"><h2>'+N[nk].title+'</h2><span class="count">'+items.length+' concepts</span></div><div class="grid">';
   items.forEach(function(k){var p=P[k[3]];
     out+='<article class="card" data-id="'+k[0]+'" data-new="'+k[8]+'"><div class="boards" style="'+vars(p,k[4])+'">'+
       '<div class="board bl"><span class="lab">Emblem left</span><div class="fit">'+lock(k,'l')+'</div></div>'+
       '<div class="board bt"><span class="lab">Emblem top</span><div class="fit">'+lock(k,'t')+'</div></div></div>'+
-      '<div class="meta"><div class="t"><span class="n">'+k[0]+'</span><span class="ttl">'+k[6]+'</span>'+(k[8]?'<span class="pill">New</span>':'')+'</div>'+
+      '<div class="meta"><div class="t"><span class="n">'+k[0]+'</span><span class="ttl">'+k[6]+'</span>'+'</div>'+
       '<p class="note">'+k[7]+'</p>'+
       '<div class="alone"><span class="chip">'+svg(k[2],p,false,k[6])+'</span><span class="chip sm">'+svg(k[2],p,false,k[6])+'</span><span class="chip" style="background:'+p.p+';border-color:'+p.p+'">'+svg(k[2],p,true,k[6])+'</span>'+
       '<small>'+p.name+'</small><span class="pd"><i style="background:'+p.p+'"></i><i style="background:'+p.s+'"></i><i style="background:'+p.t+'"></i></span></div>'+
