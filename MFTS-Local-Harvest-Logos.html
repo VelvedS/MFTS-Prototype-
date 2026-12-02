@@ -29,10 +29,18 @@ p{margin:0}
 .lede{max-width:66ch;color:var(--muted);font-size:16px}
 .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.14em;font-weight:700;color:var(--accent);margin-bottom:10px}
 
-.brief{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;margin-top:28px;padding-block:24px;border-block:1px solid var(--line)}
+.names{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.namegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px}
+.name{display:flex;flex-direction:column;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;color:var(--fg);text-decoration:none}
+.name:hover{border-color:var(--accent)}
+.name .num{font-size:12px;font-weight:900;color:var(--accent);font-variant-numeric:tabular-nums}
+.name .nm{font-family:var(--f-display);font-weight:800;font-size:22px;line-height:1.1}
+.name .ct{color:var(--muted);font-size:13px}
+.sec{scroll-margin-top:16px}
+.brief{display:grid;grid-template-columns:1fr;gap:28px;margin-top:28px;padding-block:24px;border-block:1px solid var(--line)}
 .brief ul{margin:0;padding-left:18px;display:grid;gap:6px}
 .brief li{min-width:0}
-.pals{display:grid;gap:8px}
+.pals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:8px 24px}
 .pal{display:flex;align-items:center;gap:10px;font-size:13.5px}
 .pal .dots{display:flex;flex:none}
 .pal .dots i{width:18px;height:18px;border-radius:50%;margin-right:-5px;border:2px solid var(--surface)}
@@ -98,30 +106,21 @@ p{margin:0}
   <div class="eyebrow">Mass. Farm to School · Local Harvest campaign</div>
   <h1>28 Logo Concepts w/ the Emblem shown left aligned and vertically</h1>
 
-  <div class="brief">
-    <div>
-      <h3>Rules for every concept</h3>
-      <ul>
-        <li>The emblem is always a tray.</li>
-        <li>Corn and beans appear inside or around the tray, kept subtle.</li>
-        <li>Graphic and text must separate; the tray has to stand alone at small sizes.</li>
-        <li>Bold and simple, like the Vote16USA reference. Representative, not literal.</li>
-        <li>Fresh, youthful and professional. It should not feel cutesy to a high schooler.</li>
-        <li>No fish, and no leaning on sprouts.</li>
-      </ul>
+  <div class="names">
+    <h3>The five names</h3>
+    <div class="namegrid">
+      <a class="name" href="#name-ns"><span class="num">1</span><span class="nm">Now Serving MA</span><span class="ct">6 concepts</span></a>
+      <a class="name" href="#name-menu"><span class="num">2</span><span class="nm">MA on the Menu</span><span class="ct">5 concepts</span></a>
+      <a class="name" href="#name-tray"><span class="num">3</span><span class="nm">MA on Your Tray</span><span class="ct">6 concepts</span></a>
+      <a class="name" href="#name-tbt"><span class="num">4</span><span class="nm">MA, Tray by Tray</span><span class="ct">6 concepts</span></a>
+      <a class="name" href="#name-lunch"><span class="num">5</span><span class="nm">MA for Lunch</span><span class="ct">5 concepts</span></a>
     </div>
+  </div>
+
+  <div class="brief">
     <div>
       <h3>Color directions used</h3>
       <div class="pals" id="pals"></div>
-    </div>
-    <div>
-      <h3>What changed since round two</h3>
-      <ul>
-        <li>Each logo now has two arrangements: emblem left and emblem top.</li>
-        <li>Kept: T01, T02, T03, T05, T06, T07, T12, T13, T14, T15, T23, T28, T30.</li>
-        <li>Removed: T04, T08, T09, T10, T11, T16, T17, T18, T19, T20, T21, T22, T24, T25, T26, T27, T29.</li>
-        <li>New: T31 to T45, tagged New on the card.</li>
-      </ul>
     </div>
   </div>
 
@@ -271,7 +270,7 @@ document.getElementById('pals').innerHTML=ph;
 var out='';
 Object.keys(N).forEach(function(nk){
   var items=K.filter(function(k){return k[1]===nk;}),nn=items.filter(function(k){return k[8];}).length;
-  out+='<section class="sec"><div class="sechead"><h2>'+N[nk].title+'</h2><span class="count">'+items.length+' concepts · '+nn+' new</span></div><div class="grid">';
+  out+='<section class="sec" id="name-'+nk+'"><div class="sechead"><h2>'+N[nk].title+'</h2><span class="count">'+items.length+' concepts · '+nn+' new</span></div><div class="grid">';
   items.forEach(function(k){var p=P[k[3]];
     out+='<article class="card" data-id="'+k[0]+'" data-new="'+k[8]+'"><div class="boards" style="'+vars(p,k[4])+'">'+
       '<div class="board bl"><span class="lab">Emblem left</span><div class="fit">'+lock(k,'l')+'</div></div>'+
