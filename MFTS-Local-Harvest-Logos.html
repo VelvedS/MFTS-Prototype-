@@ -37,6 +37,11 @@ p{margin:0}
 .name .nm{font-family:var(--f-display);font-weight:800;font-size:22px;line-height:1.1}
 .name .ct{color:var(--muted);font-size:13px}
 .sec{scroll-margin-top:16px}
+.name.later{background:transparent;border-style:dashed}
+.name.later:hover{border-color:var(--line)}
+.name.later .num{color:var(--muted)}
+@media (min-width:1000px){.namegrid{grid-template-columns:repeat(5,1fr)}}
+.namenote{margin-top:12px;color:var(--muted);font-size:13.5px}
 .brief{display:grid;grid-template-columns:1fr;gap:28px;margin-top:28px;padding-block:24px;border-block:1px solid var(--line)}
 .brief ul{margin:0;padding-left:18px;display:grid;gap:6px}
 .brief li{min-width:0}
@@ -107,14 +112,20 @@ p{margin:0}
   <h1>28 Logo Concepts w/ the Emblem shown left aligned and vertically</h1>
 
   <div class="names">
-    <h3>The five names</h3>
+    <h3>The ten names</h3>
     <div class="namegrid">
       <a class="name" href="#name-ns"><span class="num">1</span><span class="nm">Now Serving MA</span><span class="ct">6 concepts</span></a>
       <a class="name" href="#name-menu"><span class="num">2</span><span class="nm">MA on the Menu</span><span class="ct">5 concepts</span></a>
       <a class="name" href="#name-tray"><span class="num">3</span><span class="nm">MA on Your Tray</span><span class="ct">6 concepts</span></a>
       <a class="name" href="#name-tbt"><span class="num">4</span><span class="nm">MA, Tray by Tray</span><span class="ct">6 concepts</span></a>
       <a class="name" href="#name-lunch"><span class="num">5</span><span class="nm">MA for Lunch</span><span class="ct">5 concepts</span></a>
+      <div class="name later"><span class="num">6</span><span class="nm">MA Lunch Lineup</span><span class="ct">No concepts yet</span></div>
+      <div class="name later"><span class="num">7</span><span class="nm">MA Makes the Menu</span><span class="ct">No concepts yet</span></div>
+      <div class="name later"><span class="num">8</span><span class="nm">The MA Ingredient</span><span class="ct">No concepts yet</span></div>
+      <div class="name later"><span class="num">9</span><span class="nm">Made With MA Ingredients</span><span class="ct">No concepts yet</span></div>
+      <div class="name later"><span class="num">10</span><span class="nm">MA by the Bite</span><span class="ct">No concepts yet</span></div>
     </div>
+    <p class="namenote">Names 6 to 10 are still on the table. Logo concepts on this page cover names 1 to 5 only.</p>
   </div>
 
   <div class="brief">
