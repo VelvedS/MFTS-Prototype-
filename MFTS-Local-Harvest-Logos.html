@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Local Harvest Logo Concepts — Massachusetts Farm to School</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;900&family=Archivo+Black&family=Barlow+Condensed:wght@600;800&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,600&family=Outfit:wght@500;800&family=Rubik:wght@500;800&display=swap">
+<style>
+/* Layout: a short brief up top, then five name sections. Each card stacks two white artboards: emblem left, then emblem top. */
+:root{
+  --bg:#F3F5F1; --surface:#FFFFFF; --fg:#17231D; --muted:#56635B; --line:#D9DED6;
+  --accent:#1D5FBF; --corn:#F6B81A; --on-corn:#17231D;
+  --board:#FFFFFF; --board-line:#D8DDD5; --board-muted:#6B766F;
+  --f-display:'Bricolage Grotesque','Archivo',system-ui,sans-serif;
+  --f-body:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#121A16; --surface:#1B2620; --fg:#EAF0EA; --muted:#A3B0A7; --line:#2E3B33; --accent:#8DB6F5; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#121A16; --surface:#1B2620; --fg:#EAF0EA; --muted:#A3B0A7; --line:#2E3B33; --accent:#8DB6F5; color-scheme:dark }
+
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.5}
+.wrap{max-width:1240px;margin:0 auto;padding-block:36px 72px;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+h1{font-family:var(--f-display);font-weight:800;font-size:clamp(28px,4.6vw,44px);line-height:1.06;margin:0 0 10px;text-wrap:balance;letter-spacing:-.01em;max-width:22ch}
+h2{font-family:var(--f-display);font-weight:800;font-size:clamp(22px,3vw,30px);margin:0;line-height:1.1}
+h3{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:0 0 10px;font-weight:700}
+p{margin:0}
+.lede{max-width:66ch;color:var(--muted);font-size:16px}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.14em;font-weight:700;color:var(--accent);margin-bottom:10px}
+
+.brief{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;margin-top:28px;padding-block:24px;border-block:1px solid var(--line)}
+.brief ul{margin:0;padding-left:18px;display:grid;gap:6px}
+.brief li{min-width:0}
+.pals{display:grid;gap:8px}
+.pal{display:flex;align-items:center;gap:10px;font-size:13.5px}
+.pal .dots{display:flex;flex:none}
+.pal .dots i{width:18px;height:18px;border-radius:50%;margin-right:-5px;border:2px solid var(--surface)}
+.pal b{font-weight:700}
+.pal span{color:var(--muted)}
+
+.sec{margin-top:52px}
+.sechead{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.sechead .count{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(360px,100%),1fr));gap:16px}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.board{position:relative;background:var(--board);display:flex;align-items:center;justify-content:center;padding:36px 16px 24px;min-width:0}
+.board.bl{min-height:178px}
+.board.bt{min-height:232px;border-top:1px dashed var(--board-line)}
+.board .lab{position:absolute;top:11px;left:14px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--board-muted)}
+.fit{width:100%;min-width:0;display:flex;justify-content:center;align-items:center}
+.lock{display:flex;flex:none;align-items:center;gap:16px;transform-origin:center}
+.lock.v{flex-direction:column;gap:12px;text-align:center}
+.lock svg{width:102px;height:102px;flex:none;display:block}
+.lock.v svg{width:96px;height:96px}
+
+.meta{padding:14px 16px 16px;display:grid;gap:10px;border-top:1px solid var(--line)}
+.meta .t{display:flex;gap:10px;align-items:baseline}
+.meta .n{font-variant-numeric:tabular-nums;font-weight:900;color:var(--accent);font-size:13px}
+.meta .ttl{font-weight:700}
+.meta .pill{margin-left:auto;font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--corn);color:var(--on-corn);padding:2px 8px;border-radius:999px}
+.meta .note{color:var(--muted);font-size:13.5px}
+.alone{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.alone .chip{background:var(--board);border:1px solid var(--line);border-radius:8px;display:flex;align-items:center;justify-content:center;width:52px;height:52px}
+.alone .chip.sm svg{width:22px;height:22px}
+.alone .chip svg{width:36px;height:36px;display:block}
+.alone .pd{display:flex;margin-left:auto}
+.alone .pd i{width:16px;height:16px;border-radius:50%;margin-left:-4px;border:2px solid var(--surface)}
+.alone small{color:var(--muted);font-size:12px}
+
+/* wordmarks: always drawn on the white board, colored by the concept's palette */
+.wm{font-family:var(--f);font-weight:var(--fw);color:var(--p);line-height:.92;white-space:nowrap}
+.wm .x{color:var(--x)}
+.wA .big,.wE .big{font-size:60px;letter-spacing:-.02em}
+.wA .sm{font-family:var(--f-body);font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.16em;color:var(--x);line-height:1.5}
+.wB{font-size:27px;letter-spacing:-.01em}
+.wB.two{font-size:31px;line-height:1.05}
+.wC{display:flex;align-items:center;gap:10px}
+.wC .big{font-size:54px;letter-spacing:-.02em}
+.wC .side{font-size:21px;line-height:1.02;color:var(--x);text-align:left}
+.wD{font-size:36px;text-transform:uppercase;letter-spacing:.01em}
+.wD.two{font-size:39px;line-height:.98}
+.wD .ol{color:transparent;-webkit-text-stroke:1.4px var(--x)}
+.wE .tag{display:inline-block;margin-top:6px;background:var(--s);color:var(--on);font-family:var(--f-body);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.12em;padding:5px 10px;border-radius:5px;line-height:1.2}
+
+.pair{margin-top:52px;padding-top:24px;border-top:1px solid var(--line)}
+.pairrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(560px,100%),1fr));gap:16px;margin-top:16px}
+.pairrow .board{border:1px solid var(--line);border-radius:10px;gap:18px;flex-wrap:wrap;padding:24px 16px;min-height:150px}
+.pairrow .div{width:1px;height:64px;background:var(--board-line)}
+.pairrow .slot{border:1.5px dashed var(--board-muted);color:var(--board-muted);border-radius:8px;padding:16px 14px;font-size:12px;text-transform:uppercase;letter-spacing:.1em;font-weight:700;text-align:center}
+.foot{margin-top:40px;color:var(--muted);font-size:13px;max-width:70ch}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="eyebrow">Mass. Farm to School · Local Harvest campaign</div>
+  <h1>28 Logo Concepts w/ the Emblem shown left aligned and vertically</h1>
+
+  <div class="brief">
+    <div>
+      <h3>Rules for every concept</h3>
+      <ul>
+        <li>The emblem is always a tray.</li>
+        <li>Corn and beans appear inside or around the tray, kept subtle.</li>
+        <li>Graphic and text must separate; the tray has to stand alone at small sizes.</li>
+        <li>Bold and simple, like the Vote16USA reference. Representative, not literal.</li>
+        <li>Fresh, youthful and professional. It should not feel cutesy to a high schooler.</li>
+        <li>No fish, and no leaning on sprouts.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Color directions used</h3>
+      <div class="pals" id="pals"></div>
+    </div>
+    <div>
+      <h3>What changed since round two</h3>
+      <ul>
+        <li>Each logo now has two arrangements: emblem left and emblem top.</li>
+        <li>Kept: T01, T02, T03, T05, T06, T07, T12, T13, T14, T15, T23, T28, T30.</li>
+        <li>Removed: T04, T08, T09, T10, T11, T16, T17, T18, T19, T20, T21, T22, T24, T25, T26, T27, T29.</li>
+        <li>New: T31 to T45, tagged New on the card.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div id="sections"></div>
+
+  <div class="pair">
+    <h3>Pairing with a district</h3>
+    <p class="lede">With the emblem on the left, a district mark sits to the right behind a divider. Shown here with T01.</p>
+    <div class="pairrow" id="pairrow"></div>
+  </div>
+
+  <p class="foot">Sources: “Local Harvest_Kendall_Logo Notes” and the Nov 24 MFTS check-in notes. District logos and exact brand colors are still to come from the districts, so the blues and oranges here are close matches, not sampled values. Type is set in Google fonts for now; final letterforms get refined on the short list.</p>
+</div>
+
+<script>
+(function(){
+var uid=0;
+function R(x,y,w,h,rx,f,extra){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+f+'" '+(extra||'')+'/>';}
+function C(cx,cy,r,f,extra){return '<circle cx="'+cx+'" cy="'+cy+'" r="'+r+'" fill="'+f+'" '+(extra||'')+'/>';}
+function path(d,f,extra){return '<path d="'+d+'" fill="'+f+'" '+(extra||'')+'/>';}
+function grid(x,y,cols,rows,cw,ch,g,f,rx,stag){var o='';for(var r=0;r<rows;r++){for(var c=0;c<cols+(stag&&r%2?1:0);c++){var xx=x+c*(cw+g)-(stag&&r%2?(cw+g)/2:0);o+=R(+xx.toFixed(2),+(y+r*(ch+g)).toFixed(2),cw,ch,rx,f);}}return o;}
+function bean(d,sw,col){return '<path d="'+d+'" fill="none" stroke="'+col+'" stroke-width="'+sw+'" stroke-linecap="round"/>';}
+function leaf(x1,y1,x2,y2,b1,b2,f){var mx=(x1+x2)/2,my=(y1+y2)/2,dx=x2-x1,dy=y2-y1,l=Math.hypot(dx,dy),nx=-dy/l,ny=dx/l;
+  return '<path d="M'+x1+','+y1+' Q'+(mx+nx*b1).toFixed(1)+','+(my+ny*b1).toFixed(1)+' '+x2+','+y2+' Q'+(mx+nx*b2).toFixed(1)+','+(my+ny*b2).toFixed(1)+' '+x1+','+y1+'Z" fill="'+f+'"/>';}
+function clip(shape,inner){var id='c'+(++uid);return '<clipPath id="'+id+'">'+shape+'</clipPath><g clip-path="url(#'+id+')">'+inner+'</g>';}
+function W(c,x,y,w,h,r){return R(x,y,w,h,r||6,c.w);}
+function lips(x,y,w,col){return R(x,y,w,11,5.5,col)+R(x,y-8,9,16,4.5,col)+R(x+w-9,y-8,9,16,4.5,col);}
+function kr(x,y,w,h,a,f){return '<rect x="'+(-w/2)+'" y="'+(-h/2)+'" width="'+w+'" height="'+h+'" rx="'+(w/2)+'" fill="'+f+'" transform="translate('+x+','+y+') rotate('+a+')"/>';}
+function quote(x,y,k,f){return '<g fill="'+f+'" transform="translate('+x+','+y+') rotate(180) scale('+k+') translate(-51,-54.5)"><circle cx="50" cy="42" r="20"/><path d="M69.5,45 C73,70 58,84 39,87 C50,79 54,69 50,61 Z"/></g>';}
+var KERN='M32,29 C41,29 49,32 49,42 C49,54 41,71 32,71 C23,71 15,54 15,42 C15,32 23,29 32,29 Z';
+
+var M={
+ /* kept from round two */
+ classic:function(c){return R(6,20,88,60,13,c.p)+W(c,14,28,36,44,7)+W(c,56,28,30,19)+W(c,56,53,30,19)+grid(61,33.5,3,1,5,8,2.5,c.s,2.5)+bean('M65,65 A8,8 0 0 1 77,60',6,c.t);},
+ mondrian:function(c){return R(15.5,29.5,34,41,5,c.s)+R(9,23,82,54,11,'none','stroke="'+c.p+'" stroke-width="6"')+'<path d="M56,23 V77 M56,50 H91" stroke="'+c.p+'" stroke-width="6" fill="none"/>'+bean('M67,66 A8,8 0 0 1 80,61',6.5,c.t);},
+ kernelWells:function(c){return R(6,20,88,60,14,c.p)+grid(15,29,3,2,21,19.5,3.5,c.s,8)+R(64,29,21,19.5,8,c.w);},
+ beanWell:function(c){return R(6,20,88,60,14,c.p)+C(33,50,19,c.w)+bean('M66,38 A14,14 0 0 1 66,62',13,c.w)+grid(24.5,45,3,1,4.6,10,1.6,c.s,2.3);},
+ cornerLeaf:function(c){return R(8,28,76,50,12,'none','stroke="'+c.p+'" stroke-width="7"')+'<path d="M46,28 V78" stroke="'+c.p+'" stroke-width="7"/>'+R(21.5,44,11,18,5.5,c.s)+leaf(56,50,99,4,30,-30,c.w)+leaf(60,46,95,9,22,-22,c.t);},
+ rails:function(c){return R(18,20,64,42,10,c.p)+W(c,25,27,24,28,5)+W(c,54,27,21,12,4)+W(c,54,43,21,12,4)+R(33,34,8,14,4,c.s)+R(4,69,92,5,2.5,c.t)+R(4,80,92,5,2.5,c.t)+R(4,33,9,4,2,c.s)+R(1,43,12,4,2,c.s);},
+ cropBadge:function(c){return clip(C(50,50,46,'#000'),C(50,50,46,c.s)+'<g transform="rotate(-18 50 50)">'+R(14,34,100,64,14,c.p)+W(c,24,44,36,44,7)+W(c,68,44,36,19)+W(c,68,69,36,19)+bean('M36,68 A9,9 0 0 1 50,62',8,c.t)+'</g>');},
+ trayBubble:function(c){return R(6,10,88,58,13,c.p)+'<path d="M24,64 L24,90 L50,64 Z" fill="'+c.p+'"/>'+W(c,14,18,34,42)+W(c,54,18,32,18)+W(c,54,42,32,18)+grid(60,23,3,1,5,8,2.5,c.s,2.5)+bean('M64,53 A8,8 0 0 1 76,49',5.5,c.t);},
+ kernelRow:function(c){return R(6,20,88,60,13,c.p)+W(c,14,28,44,20)+W(c,64,28,22,20)+W(c,14,54,72,18)+grid(20,58.5,6,1,7,9,3.6,c.s,3);},
+ lineart:function(c){return R(8,22,84,56,14,'none','stroke="'+c.p+'" stroke-width="6"')+C(32,50,15,'none','stroke="'+c.p+'" stroke-width="5"')+C(32,50,5.5,c.s)+R(58,31,24,13,5,'none','stroke="'+c.p+'" stroke-width="5"')+bean('M62,63 A10,10 0 0 1 78,58',7,c.t);},
+ perspective:function(c){return '<path d="M22,26 H78 L94,78 H6 Z" fill="'+c.p+'" stroke="'+c.p+'" stroke-width="8" stroke-linejoin="round"/>'+'<path d="M26,32 H47 L46,72 H15 Z M53,32 H74 L79,49 H53.5 Z M53.5,55 H81 L85,72 H54 Z" fill="'+c.w+'"/>'+C(62,63.5,3.6,c.s)+C(70,63.5,3.6,c.s)+C(78,63.5,3.6,c.s);},
+ confetti:function(c){return kr(28,42,9,16,-24,c.s)+kr(50,24,9,16,0,c.s)+kr(72,42,9,16,24,c.s)+kr(40,10,7,12,-12,c.s)+bean('M56,48 A8,8 0 0 1 68,44',6.5,c.t)+bean('M34,26 A7,7 0 0 1 24,20',5.5,c.t)+lips(6,70,88,c.p)+R(26,87,48,5,2.5,c.p);},
+ sunTray:function(c){var o='';for(var a=-60;a<=60;a+=30){o+='<rect x="-4.5" y="-41" width="9" height="16" rx="4.5" fill="'+c.s+'" transform="translate(50,60) rotate('+a+')"/>';}
+   return o+'<path d="M32,60 A18,18 0 0 1 68,60 Z" fill="'+c.s+'"/>'+lips(6,62,88,c.p)+R(26,80,48,5.5,2.75,c.t);},
+
+ /* new in round three */
+ marquee:function(c){return '<rect x="5.15" y="19.25" width="89.7" height="61.5" rx="11.97" fill="none" stroke="'+c.s+'" stroke-width="5.6" stroke-linecap="round" stroke-dasharray="0.1 9.3"/>'+R(14.5,28.5,71,43,8,c.p)+W(c,20.5,34.5,26,31,5)+W(c,52.5,34.5,27,12.5,4)+W(c,52.5,53,27,12.5,4)+bean('M27.5,53.5 A9,9 0 0 1 40,47',6.5,c.t);},
+ sunWell:function(c){return R(6,20,88,60,13,c.p)+C(33,50,19,c.s)+W(c,58,28,28,19)+W(c,58,53,28,19)+bean('M66,65 A8,8 0 0 1 78,60',6,c.t);},
+ colorWells:function(c){return R(6,20,88,60,13,c.p)+R(14,28,38,44,7,c.s)+R(58,28,28,19,6,c.t)+W(c,58,53,28,19)+bean('M66,65 A8,8 0 0 1 78,60',6,c.p);},
+ spoonSlot:function(c){return R(6,20,88,60,13,c.p)+W(c,14,28,33,21)+W(c,53,28,33,21)+'<ellipse cx="26" cy="63.5" rx="12" ry="8.5" fill="'+c.w+'"/>'+R(34,60.5,52,6,3,c.w)+'<ellipse cx="26" cy="63.5" rx="7" ry="4.6" fill="'+c.s+'"/>'+bean('M63,41 A8,8 0 0 1 75,36',6,c.t);},
+ leafWell:function(c){return R(6,20,88,60,13,c.p)+leaf(16,70,50,30,26,-26,c.w)+leaf(20.5,64.7,45.5,35.3,17,-17,c.t)+'<path d="M24,60.6 L40,41.8" stroke="'+c.w+'" stroke-width="2.2" stroke-linecap="round"/>'+W(c,58,28,28,19)+W(c,58,53,28,19)+grid(62,58.5,3,1,5,8,2.5,c.s,2.5);},
+ shapeWells:function(c){return R(6,20,88,60,13,c.p)+path(KERN,c.s)+'<ellipse cx="32" cy="57" rx="4.6" ry="8" fill="'+c.w+'" opacity=".45"/>'+bean('M66,37 A16,16 0 0 1 66,63',15,c.w);},
+ closeUp:function(c){return path('M0,14 H78 Q94,14 94,30 V70 Q94,86 78,86 H0 Z',c.p)+path('M0,24 H38 Q44,24 44,30 V46 Q44,52 38,52 H0 Z',c.w)+R(52,24,32,28,7,c.w)+path('M0,60 H78 Q84,60 84,66 V70 Q84,76 78,76 H0 Z',c.w)+grid(9,63.5,6,1,7,9,4,c.s,3)+bean('M14,43 A11,11 0 0 1 31,34',8,c.t);},
+ arrowTray:function(c){return R(6,20,88,60,13,c.p)+path('M16,30 H39 L53.5,50 L39,70 H16 Z',c.s,'stroke="'+c.s+'" stroke-width="4" stroke-linejoin="round"')+path('M51.5,30 H84 V70 H51.5 L66,50 Z',c.w,'stroke="'+c.w+'" stroke-width="4" stroke-linejoin="round"')+bean('M72,55 A8,8 0 0 1 80,46',6,c.t);},
+ popTray:function(c){return R(13,29,82,54,12,c.s)+R(8,23,82,54,12,c.w,'stroke="'+c.p+'" stroke-width="6"')+'<path d="M52,23 V77 M52,50 H90" stroke="'+c.p+'" stroke-width="6" fill="none"/>'+R(24.5,40.5,11,19,5.5,c.s)+bean('M63,66 A8,8 0 0 1 76,61',6.5,c.t);},
+ quoteTray:function(c){return R(6,20,88,60,13,c.p)+quote(24,50,.4,c.s)+quote(44,50,.4,c.s)+W(c,58,28,28,19)+W(c,58,53,28,19)+bean('M66,65 A8,8 0 0 1 78,60',6,c.t);},
+ capeBean:function(c){return R(5,24,70,46,11,c.p)+W(c,12,31,27,32,6)+W(c,44,31,24,13,5)+W(c,44,49,24,14,5)+R(21,38.5,9,17,4.5,c.s)+bean('M76,63 Q95,65 92,41',11,c.t);},
+ leafTray:function(c){return path('M36,20 H85 Q94,20 94,29 V50 Q94,80 64,80 H15 Q6,80 6,71 V50 Q6,20 36,20 Z',c.p)+path('M36,28 H44 Q47,28 47,31 V69 Q47,72 44,72 H18 Q14,72 14,68 V50 Q14,28 36,28 Z',c.w)+path('M56,28 H82 Q86,28 86,32 V50 Q86,72 64,72 H56 Q53,72 53,69 V31 Q53,28 56,28 Z',c.w)+R(26.5,42,10,17,5,c.s)+bean('M63,54 A8,8 0 0 1 75,49',6.5,c.t);},
+ sunriseWells:function(c){return R(6,20,88,60,13,c.p)+clip(R(14,28,72,44,7,'#000'),R(14,28,72,44,0,c.w)+'<path d="M14,72 L92,27 M14,72 L44,20" stroke="'+c.p+'" stroke-width="6" fill="none"/>'+C(14,72,27,c.p)+C(14,72,21,c.s))+bean('M62,65 A8,8 0 0 1 74,60',6,c.t);},
+ sunBehind:function(c){return C(50,38,27,c.s)+R(4,36,92,50,12,c.p,'stroke="'+c.w+'" stroke-width="4"')+W(c,12,44,36,34,6)+W(c,54,44,34,14,5)+W(c,54,64,34,14,5)+bean('M23,65 A9,9 0 0 1 37,58',7,c.t);},
+ notify:function(c){return R(6,26,82,54,13,c.p)+W(c,14,34,30,38,6)+W(c,50,50,30,22,6)+bean('M58,64 A8,8 0 0 1 71,59',6,c.t)+C(84,27,15.5,c.w)+C(84,27,11.5,c.s);}
+};
+
+var P={
+ blueCorn:{name:'School blue + corn',why:'Sits beside the district blues; corn yellow carries the food.',p:'#1D5FBF',s:'#F6B81A',t:'#0F2A52',x:'#0F2A52',on:'#0F2A52'},
+ skyCorn:{name:'Bright blue + corn',why:'A lighter, friendlier blue than the district blues.',p:'#1877C9',s:'#FFC72C',t:'#123A6B',x:'#123A6B',on:'#123A6B'},
+ blueLeaf:{name:'Blue tray + green',why:'The “green veg + blue tray” note, with corn yellow as the accent.',p:'#1D5FBF',s:'#F6B81A',t:'#2E8B4A',x:'#1F6B3A',on:'#0F2A52'},
+ bpsOrange:{name:'Blue + orange',why:'Closest to BPS Eats, the most active district.',p:'#2469B3',s:'#EE7A30',t:'#12305A',x:'#C9581A',on:'#12305A'},
+ navyFresh:{name:'Navy, corn + green',why:'A dark tray so the corn yellow and the green both stand out.',p:'#152A5C',s:'#F6B81A',t:'#35A862',x:'#1F7A46',on:'#152A5C',rt:'#35A862'},
+ cranberry:{name:'Cranberry bean',why:'A step away from school blue; still very Massachusetts.',p:'#8C2A3C',s:'#F3B62E',t:'#23395B',x:'#23395B',on:'#3D0F19'},
+ teal:{name:'MFTS teal',why:'Ties back to the Mass. Farm to School site.',p:'#0B7C80',s:'#FFC738',t:'#073B3F',x:'#073B3F',on:'#073B3F'},
+ inkPop:{name:'Navy + gold',why:'Highest contrast; prints well in one or two colors.',p:'#14213D',s:'#FCA311',t:'#1F8A7D',x:'#1F8A7D',on:'#14213D'}
+};
+var F={
+ barlow:["'Barlow Condensed','Arial Narrow',sans-serif",800],
+ fraunces:["'Fraunces',Georgia,serif",900],
+ archivo:["'Archivo Black','Arial Black',sans-serif",400],
+ brico:["'Bricolage Grotesque','Archivo',sans-serif",800],
+ rubik:["'Rubik','Arial',sans-serif",800],
+ outfit:["'Outfit','Arial',sans-serif",800]
+};
+var N={
+ ns:{title:'Now Serving MA',ma:'MA',rest:'Now Serving',r1:'Now',r2:'Serving',first:'rest'},
+ menu:{title:'MA on the Menu',ma:'MA',rest:'on the Menu',r1:'on the',r2:'Menu',first:'ma'},
+ tray:{title:'MA on Your Tray',ma:'MA',rest:'on Your Tray',r1:'on Your',r2:'Tray',first:'ma'},
+ tbt:{title:'MA, Tray by Tray',ma:'MA,',rest:'Tray by Tray',r1:'Tray',r2:'by Tray',first:'ma'},
+ lunch:{title:'MA for Lunch',ma:'MA',rest:'for Lunch',r1:'for',r2:'Lunch',first:'ma'}
+};
+// [id, name, mark, palette, font, wordmark style, title, note, new]
+var K=[
+ ['T01','ns','classic','blueLeaf','archivo','C','Classic tray','The five-second read: a three-well tray with a few kernels and one bean.',0],
+ ['T02','ns','trayBubble','teal','brico','B','Tray callout','The tray is the speech bubble. It announces what is being served.',0],
+ ['T03','ns','confetti','blueCorn','barlow','D','Fresh off the tray','A tray in profile with corn and beans landing on it.',0],
+ ['T05','ns','cropBadge','bpsOrange','outfit','E','Tray badge','A tray cropped inside a round badge. Made for social and stickers.',0],
+ ['T06','ns','rails','inkPop','rubik','C','On the line','A tray sliding down the lunch line rails.',0],
+ ['T31','ns','marquee','blueCorn','outfit','A','Marquee tray','A tray ringed with kernel dots, like the lights on a now-serving sign.',1],
+
+ ['T07','menu','mondrian','blueCorn','fraunces','C','Line tray','An outlined tray with one well filled corn yellow. Very quiet, very clean.',0],
+ ['T12','menu','lineart','teal','brico','B','Outline tray','All line work with two spots of color for the corn and the bean.',0],
+ ['T32','menu','sunWell','skyCorn','archivo','A','Sun well','One round well filled corn yellow. The bean sits in the corner well.',1],
+ ['T33','menu','colorWells','navyFresh','brico','C','Full tray','A dark tray with a corn-yellow well, a green well and one bean.',1],
+ ['T34','menu','spoonSlot','inkPop','rubik','C','Spoon slot','The bottom well is a spoon holding a scoop of corn. You see the tray first, the spoon second.',1],
+
+ ['T13','tray','kernelWells','blueCorn','archivo','C','Kernel wells','The tray wells are the kernels. Carried over from round one and cleaned up.',0],
+ ['T14','tray','cornerLeaf','blueLeaf','brico','A','Tray + leaf','A blue tray with a green leaf across the corner, straight from the notes.',0],
+ ['T15','tray','beanWell','cranberry','fraunces','B','Bean well','A round well and a bean-shaped well. The corn is three small kernels.',0],
+ ['T35','tray','leafWell','blueLeaf','rubik','A','Leaf well','One well is cut in the shape of a leaf. A cousin of T14 with the leaf inside the tray.',1],
+ ['T36','tray','shapeWells','navyFresh','fraunces','B','Corn and bean wells','Two wells only: one shaped like a kernel, one like a bean.',1],
+ ['T37','tray','closeUp','skyCorn','outfit','E','Close-up tray','The tray cropped tight, the way you see it when it is yours.',1],
+
+ ['T23','tbt','kernelRow','teal','rubik','A','Kernel row','Two empty wells and one long well with a row of kernels.',0],
+ ['T38','tbt','arrowTray','blueCorn','archivo','A','Arrow tray','The yellow well is an arrow moving down the line. Tray first, arrow second.',1],
+ ['T39','tbt','popTray','inkPop','barlow','D','Pop tray','An outlined tray with a gold drop shadow, like a sticker.',1],
+ ['T40','tbt','quoteTray','cranberry','brico','B','Quote tray','Two kernels sit in the tray as quotation marks, for the stories behind the food.',1],
+ ['T41','tbt','capeBean','blueLeaf','outfit','E','Tray with a hook','A plain tray with one green bean curling off the corner like the Cape. The only state reference in the set.',1],
+ ['T42','tbt','leafTray','teal','fraunces','C','Leaf-cut tray','The tray itself is cut like a leaf: two round corners, two square.',1],
+
+ ['T28','lunch','sunTray','cranberry','outfit','E','Sunrise tray','A tray in profile with a corn-kernel sun coming up behind it.',0],
+ ['T30','lunch','perspective','inkPop','rubik','C','Tray in front of you','The tray as you see it at the table, in perspective.',0],
+ ['T43','lunch','sunriseWells','inkPop','brico','C','Sunburst wells','The wells fan out from a corn-yellow sun in the corner.',1],
+ ['T44','lunch','sunBehind','skyCorn','rubik','E','Sun-up tray','A corn-yellow sun rising behind the tray. The top-view partner to T28.',1],
+ ['T45','lunch','notify','cranberry','archivo','A','New on the tray','A tray with a kernel-yellow alert dot, like a new message. Reads young without being cute.',1]
+];
+
+function cols(p,rev){return rev?{p:'#FFFFFF',s:p.s,t:p.rt||'#FFFFFF',w:p.p}:{p:p.p,s:p.s,t:p.t,w:'#FFFFFF'};}
+function svg(mark,p,rev,label){return '<svg viewBox="0 0 100 100" role="img" aria-label="'+(label||mark)+' emblem">'+M[mark](cols(p,rev))+'</svg>';}
+// arr: 'l' = emblem left, 't' = emblem top
+function wm(n,st,arr){var a=N[n],big='<div class="big">'+a.ma+'</div>';
+  if(st==='A'){var sm='<div class="sm">'+a.rest+'</div>';return '<div class="wm wA">'+(a.first==='rest'?sm+big:big+sm)+'</div>';}
+  if(st==='E'){var tg='<div><span class="tag">'+a.rest+'</span></div>';return '<div class="wm wE">'+big+tg+'</div>';}
+  if(st==='C'){var side='<div class="side"><div>'+a.r1+'</div><div>'+a.r2+'</div></div>';return '<div class="wm wC">'+(a.first==='rest'?side+big:big+side)+'</div>';}
+  var cls=st==='D'?'ol':'x',m='<span>'+a.ma+'</span>';
+  function r(t){return '<span class="'+cls+'">'+t+'</span>';}
+  if(arr==='l'){var l1=a.first==='rest'?r(a.r1):m+' '+r(a.r1),l2=a.first==='rest'?r(a.r2)+' '+m:r(a.r2);
+    return '<div class="wm w'+st+' two"><div>'+l1+'</div><div>'+l2+'</div></div>';}
+  return '<div class="wm w'+st+'">'+(a.first==='rest'?r(a.rest)+' '+m:m+' '+r(a.rest))+'</div>';}
+function vars(p,f){return '--p:'+p.p+';--s:'+p.s+';--t:'+p.t+';--x:'+p.x+';--on:'+p.on+';--f:'+F[f][0]+';--fw:'+F[f][1];}
+function lock(k,arr){return '<div class="lock '+(arr==='l'?'h':'v')+'">'+svg(k[2],P[k[3]],false,k[6])+wm(k[1],k[5],arr)+'</div>';}
+
+var used={};K.forEach(function(k){used[k[3]]=1;});
+var ph='';Object.keys(P).forEach(function(key){if(!used[key])return;var p=P[key];ph+='<div class="pal"><span class="dots"><i style="background:'+p.p+'"></i><i style="background:'+p.s+'"></i><i style="background:'+p.t+'"></i></span><div><b>'+p.name+'.</b> <span>'+p.why+'</span></div></div>';});
+document.getElementById('pals').innerHTML=ph;
+
+var out='';
+Object.keys(N).forEach(function(nk){
+  var items=K.filter(function(k){return k[1]===nk;}),nn=items.filter(function(k){return k[8];}).length;
+  out+='<section class="sec"><div class="sechead"><h2>'+N[nk].title+'</h2><span class="count">'+items.length+' concepts · '+nn+' new</span></div><div class="grid">';
+  items.forEach(function(k){var p=P[k[3]];
+    out+='<article class="card" data-id="'+k[0]+'" data-new="'+k[8]+'"><div class="boards" style="'+vars(p,k[4])+'">'+
+      '<div class="board bl"><span class="lab">Emblem left</span><div class="fit">'+lock(k,'l')+'</div></div>'+
+      '<div class="board bt"><span class="lab">Emblem top</span><div class="fit">'+lock(k,'t')+'</div></div></div>'+
+      '<div class="meta"><div class="t"><span class="n">'+k[0]+'</span><span class="ttl">'+k[6]+'</span>'+(k[8]?'<span class="pill">New</span>':'')+'</div>'+
+      '<p class="note">'+k[7]+'</p>'+
+      '<div class="alone"><span class="chip">'+svg(k[2],p,false,k[6])+'</span><span class="chip sm">'+svg(k[2],p,false,k[6])+'</span><span class="chip" style="background:'+p.p+';border-color:'+p.p+'">'+svg(k[2],p,true,k[6])+'</span>'+
+      '<small>'+p.name+'</small><span class="pd"><i style="background:'+p.p+'"></i><i style="background:'+p.s+'"></i><i style="background:'+p.t+'"></i></span></div>'+
+      '</div></article>';});
+  out+='</div></section>';
+});
+document.getElementById('sections').innerHTML=out;
+
+var k1=K[0],pr='';['Boston','Springfield','Worcester'].forEach(function(d){
+  pr+='<div class="board" style="'+vars(P[k1[3]],k1[4])+'">'+lock(k1,'l')+'<span class="div"></span><span class="slot">'+d+'<br>District logo</span></div>';});
+document.getElementById('pairrow').innerHTML=pr;
+
+// shrink any lockup that is wider than its board (narrow phones, wide fallback fonts)
+function fit(){var fs=document.querySelectorAll('.fit');for(var i=0;i<fs.length;i++){var l=fs[i].firstElementChild;l.style.transform='';var a=fs[i].clientWidth,w=l.offsetWidth;if(a>0&&w>a){l.style.transform='scale('+(a/w).toFixed(3)+')';}}}
+fit();
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(fit);}
+window.addEventListener('resize',fit);
+})();
+</script>
+
+</body></html>
