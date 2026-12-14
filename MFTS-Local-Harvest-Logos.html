@@ -112,7 +112,7 @@ p{margin:0}
 
   <div class="pair">
     <h3>Pairing with a district</h3>
-    <p class="lede">With the emblem on the left, a district mark sits to the right behind a divider. Shown here with T14.</p>
+    <p class="lede">With the emblem on the left, a district mark sits to the right behind a divider. Shown here with Tray + leaf (1).</p>
     <div class="pairrow" id="pairrow"></div>
   </div>
 
@@ -153,7 +153,7 @@ var M={
  spoon:function(c){var P=[[60.6,27.6],[70.2,37.2]],s='<g transform="translate(-6.6,-6.5) scale(1.13)"><path d="M13,79.8 L40.6,53.6 C46.9,47.3 40.6,32.8 56.2,17.2 C65.2,8.2 77,8 85,16 C93,24 92.8,35.8 83.8,44.8 C68.2,60.4 53.7,54.1 47.4,60.4 L21.2,88 A5.8,5.8 0 0 1 13,79.8Z" fill="'+c.p+'"/>';P.forEach(function(p){s+=kr(p[0],p[1],12,18,45,c.w);});s+=kb(76.5,21.5,1.42,-45,c.w);P.forEach(function(p){s+=kr(p[0],p[1],6.5,12.5,45,c.s);});return s+kb(76.5,21.5,1,-45,c.t)+'</g>';}
 };
 
-// The one palette (T14's). p = tray, t = leaf and green elements, s = corn accent, x = small words of the name, on = text on tags.
+// The one palette (from Tray + leaf, concept 1). p = tray, t = leaf and green elements, s = corn accent, x = small words of the name, on = text on tags.
 var P={
  blueLeaf:{name:'Blue tray + green',p:'#1D5FBF',s:'#F6B81A',t:'#2E8B4A',x:'#1F6B3A',on:'#0F2A52'}
 };
@@ -173,27 +173,27 @@ var N={
 var G=[['fav','The three favorites'],['tray5','Five-compartment trays'],['notray','No-tray concepts']];
 // [id, section, name, mark, font, wordmark style, title, note]
 var K=[
- ['T14','fav','menu','cornerLeaf','brico','A','Tray + leaf','A blue outlined tray with a green leaf across the corner and one corn kernel.'],
- ['T35','fav','menu','leafWell','rubik','A','Leaf well','One well is cut in the shape of a leaf. Three corn kernels sit in a small well.'],
- ['T06','fav','menu','rails','rubik','C','On the line','A tray sliding along the lunch line rails, with one corn kernel.'],
- ['T14','fav','tray','cornerLeaf','brico','A','Tray + leaf','A blue outlined tray with a green leaf across the corner and one corn kernel.'],
- ['T35','fav','tray','leafWell','rubik','A','Leaf well','One well is cut in the shape of a leaf. Three corn kernels sit in a small well.'],
- ['T06','fav','tray','rails','rubik','C','On the line','A tray sliding along the lunch line rails, with one corn kernel.'],
- ['T46','tray5','menu','classic5','archivo','A','Classic five','An outlined tray: three small wells over one wide well and one small, with two corn kernels and a bean.'],
- ['T47','tray5','menu','mainWell5','outfit','C','Main well','Four small wells over one large main well, holding a kernel and a bean.'],
- ['T48','tray5','menu','outlineLeaf5','brico','A','Outline + leaf','An outlined tray, two wells over three, with a green leaf across the corner, like T14.'],
- ['T49','tray5','menu','sideSlot5','rubik','A','Side slot','Four wells and a utensil slot down the side, with a kernel and a bean.'],
- ['T50','tray5','menu','rails5','rubik','C','Five on the line','A five-well tray sliding along the lunch line rails, like T06.'],
- ['T51','tray5','tray','cornerLeaf5','brico','C','Corner leaf','A solid tray with four small wells and one tall well, and a green leaf across the corner.'],
- ['T52','tray5','tray','greenWell5','outfit','A','Green well','An outlined tray with the large main well filled green, four small wells and one corn kernel.'],
- ['T53','tray5','tray','leafMain5','archivo','C','Leaf in the well','A utensil slot, three small wells and a wide well holding a leaf and a kernel.'],
- ['T54','tray5','tray','twoOverThree5','fraunces','A','Two over three','Two wide wells over three small ones, with a bean and a kernel.'],
- ['T55','tray5','tray','leafLine5','rubik','A','Leaf on the line','A leaf-shaped well and four small wells, on the lunch line rails.'],
- ['T56','notray','menu','menuList','brico','B','Menu list','A menu list with corn kernels as the bullets and a leaf on the first line.'],
- ['T57','notray','menu','podLeaf','outfit','C','Leaf pod','A leaf split in blue and green, with three corn kernels down the middle like beans in a pod.'],
- ['T58','notray','menu','cornEar','archivo','A','Corn ear','An ear of corn drawn in blue, with two yellow kernels and two green husks.'],
- ['T59','notray','tray','plateLeaf','outfit','A','Plate + leaf','A lunch plate from above with a green leaf across the rim and three corn kernels.'],
- ['T60','notray','tray','spoon','rubik','C','Serving spoon','A serving spoon holding two corn kernels and a bean.']
+ ['1','fav','menu','cornerLeaf','brico','A','Tray + leaf','A blue outlined tray with a green leaf across the corner and one corn kernel.'],
+ ['2','fav','menu','leafWell','rubik','A','Leaf well','One well is cut in the shape of a leaf. Three corn kernels sit in a small well.'],
+ ['3','fav','menu','rails','rubik','C','On the line','A tray sliding along the lunch line rails, with one corn kernel.'],
+ ['1','fav','tray','cornerLeaf','brico','A','Tray + leaf','A blue outlined tray with a green leaf across the corner and one corn kernel.'],
+ ['2','fav','tray','leafWell','rubik','A','Leaf well','One well is cut in the shape of a leaf. Three corn kernels sit in a small well.'],
+ ['3','fav','tray','rails','rubik','C','On the line','A tray sliding along the lunch line rails, with one corn kernel.'],
+ ['4','tray5','menu','classic5','archivo','A','Classic five','An outlined tray: three small wells over one wide well and one small, with two corn kernels and a bean.'],
+ ['5','tray5','menu','mainWell5','outfit','C','Main well','Four small wells over one large main well, holding a kernel and a bean.'],
+ ['6','tray5','menu','outlineLeaf5','brico','A','Outline + leaf','An outlined tray, two wells over three, with a green leaf across the corner, like Tray + leaf.'],
+ ['7','tray5','menu','sideSlot5','rubik','A','Side slot','Four wells and a utensil slot down the side, with a kernel and a bean.'],
+ ['8','tray5','menu','rails5','rubik','C','Five on the line','A five-well tray sliding along the lunch line rails, like On the line.'],
+ ['9','tray5','tray','cornerLeaf5','brico','C','Corner leaf','A solid tray with four small wells and one tall well, and a green leaf across the corner.'],
+ ['10','tray5','tray','greenWell5','outfit','A','Green well','An outlined tray with the large main well filled green, four small wells and one corn kernel.'],
+ ['11','tray5','tray','leafMain5','archivo','C','Leaf in the well','A utensil slot, three small wells and a wide well holding a leaf and a kernel.'],
+ ['12','tray5','tray','twoOverThree5','fraunces','A','Two over three','Two wide wells over three small ones, with a bean and a kernel.'],
+ ['13','tray5','tray','leafLine5','rubik','A','Leaf on the line','A leaf-shaped well and four small wells, on the lunch line rails.'],
+ ['14','notray','menu','menuList','brico','B','Menu list','A menu list with corn kernels as the bullets and a leaf on the first line.'],
+ ['15','notray','menu','podLeaf','outfit','C','Leaf pod','A leaf split in blue and green, with three corn kernels down the middle like beans in a pod.'],
+ ['16','notray','menu','cornEar','archivo','A','Corn ear','An ear of corn drawn in blue, with two yellow kernels and two green husks.'],
+ ['17','notray','tray','plateLeaf','outfit','A','Plate + leaf','A lunch plate from above with a green leaf across the rim and three corn kernels.'],
+ ['18','notray','tray','spoon','rubik','C','Serving spoon','A serving spoon holding two corn kernels and a bean.']
 ];
 
 function cols(rev){return rev?{p:'#FFFFFF',s:PAL.s,t:'#FFFFFF',w:PAL.p}:{p:PAL.p,s:PAL.s,t:PAL.t,w:'#FFFFFF'};}
@@ -242,7 +242,7 @@ G.forEach(function(g){
 });
 document.getElementById('sections').innerHTML=out;
 
-var k14=K.filter(function(k){return k[0]==='T14';})[0],pr='';['Boston','Springfield','Worcester'].forEach(function(d){
+var k14=K.filter(function(k){return k[3]==='cornerLeaf';})[0],pr='';['Boston','Springfield','Worcester'].forEach(function(d){
   pr+='<div class="board" style="'+vars(k14[4])+'"><div class="fit"><div class="pairlock">'+lock(k14,'l')+'<span class="div"></span><span class="slot">'+d+'<br>District logo</span></div></div></div>';});
 document.getElementById('pairrow').innerHTML=pr;
 
